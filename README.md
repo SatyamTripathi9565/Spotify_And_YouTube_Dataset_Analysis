@@ -90,6 +90,6 @@ Stream
 ## 📷 Sample Visualizations
 
 ## Author 
-Satyam Kumar Tripathi
-Aspiring Data Analyst
-satyamtripathi0123@gmail.com
+-Satyam Kumar Tripathi
+-Aspiring Data Analyst
+-satyamtripathi0123@gmail.com
